@@ -10,4 +10,5 @@
 # Kontrol: Beşinci tahmin doğruysa kaybetme mesajı çıkmamalı.
 # Beş yanlış tahminden sonra oyun altıncı bir tahmin istememeli.
 
-# Kodunu aşağıya yaz.
+# Çözümünü öğretmeninle paylaştığın kendi GitHub depona kaydet.
+# Örnek dosya yolu: hafta-03/soru3.py

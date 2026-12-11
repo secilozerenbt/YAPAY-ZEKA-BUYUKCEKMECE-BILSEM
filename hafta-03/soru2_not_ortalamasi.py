@@ -9,4 +9,5 @@
 # Kontrol: 75, 90, 60, 85 ve 100 için ortalama 82,
 # en yüksek not 100, en düşük not 60 olmalı.
 
-# Kodunu aşağıya yaz.
+# Çözümünü öğretmeninle paylaştığın kendi GitHub depona kaydet.
+# Örnek dosya yolu: hafta-03/soru2.py

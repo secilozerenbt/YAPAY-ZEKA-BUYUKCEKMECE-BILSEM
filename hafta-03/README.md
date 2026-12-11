@@ -2,7 +2,26 @@
 
 **Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi · 7–13 Aralık 2026**
 
-Her görev için başlıktaki Python dosyasını aç. Kodunu dosyanın sonuna yaz ve programını çalıştırarak kontrol et.
+## Ödevlerini nasıl teslim edeceksin?
+
+Soruları ve ipuçlarını bu sayfadan oku. **Çözümlerini daha önce öğretmeninle paylaştığın kendi GitHub depona kaydet.**
+
+Önceki iki haftanın çözümlerini de aynı depoda düzenle. Her sorunun çözümünü ilgili haftanın klasöründe ayrı bir `.py` dosyasına kaydet.
+
+| Hafta | Kendi depondaki klasör | İlk soru için örnek dosya yolu |
+| --- | --- | --- |
+| 1. hafta | `hafta-01` | `hafta-01/soru1.py` |
+| 2. hafta | `hafta-02` | `hafta-02/soru1.py` |
+| 3. hafta | `hafta-03` | `hafta-03/soru1.py` |
+
+### GitHub’da dosya oluşturma
+
+1. Kendi ödev deponun ana sayfasında **Add file → Create new file** seçeneğine tıkla.
+2. İlk soru için dosya adı alanına `hafta-03/soru1.py` yaz. İlk dosyayı kaydettiğinde GitHub `hafta-03` klasörünü de oluşturur.
+3. Çözümünü yaz ve **Commit changes** ile kaydet.
+4. Deponun ana sayfasına dönüp diğer iki çözümü de aynı şekilde `hafta-03/soru2.py` ve `hafta-03/soru3.py` dosyalarına kaydet.
+
+Programlarını çalıştırıp sonuçları kontrol et. Öğretmenin aynı depo bağlantısından haftalık çalışmalarını karşılaştırarak gelişimini takip edebilir. Bağlantıyı yeniden göndermene gerek yok.
 
 ## ⭐ 1. [Sınıf listesi](soru1_sinif_listesi.py) · Başlangıç
 

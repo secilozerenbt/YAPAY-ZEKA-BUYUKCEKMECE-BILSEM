@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 **Ders sunumu:** [Sözlükler ve Fonksiyonlar (PDF)](sunum-sozlukler-ve-fonksiyonlar.pdf)
 
 ## Bu hafta neler öğrendik?

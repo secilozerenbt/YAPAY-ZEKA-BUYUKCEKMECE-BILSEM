@@ -2,6 +2,8 @@
 
 Her haftanın konusunu ve ödevini bu sayfada bulacaksın. Soruları buradan oku, çözümlerini kendi GitHub depona kaydet.
 
+**Bütün ödevler için son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 ## Haftalar
 
 | Hafta | Konu | Sunum | Ödev |

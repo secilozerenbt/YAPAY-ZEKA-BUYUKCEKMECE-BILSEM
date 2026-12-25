@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 **Ders sunumu:** [Karar Veren Programlar (PDF)](sunum-karar-veren-programlar.pdf)
 
 ## Bu hafta neler öğrendik?

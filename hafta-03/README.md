@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 **Ders sunumu:** [Listeler ve Döngüler (PDF)](sunum-listeler-ve-donguler.pdf)
 
 ## Bu hafta neler öğrendik?

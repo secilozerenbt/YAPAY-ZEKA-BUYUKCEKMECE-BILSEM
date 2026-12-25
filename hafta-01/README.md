@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 **Ders sunumu:** [Yapay Zekâ ile Tanışıyoruz (PDF)](sunum-yapay-zeka-ile-tanisiyoruz.pdf)
 
 ## Bu hafta neler öğrendik?

@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Ders sunumu:** [Listeler ve Döngüler (PDF)](sunum-listeler-ve-donguler.pdf)
+
 ## Bu hafta neler öğrendik?
 
 - **Liste** birçok değeri sıralı saklar: `meyveler = ["elma", "muz", "çilek"]`

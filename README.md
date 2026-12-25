@@ -4,15 +4,17 @@ Her haftanın konusunu ve ödevini bu sayfada bulacaksın. Soruları buradan oku
 
 ## Haftalar
 
-| Hafta | Konu | Ödev |
-| --- | --- | --- |
-| 01 | Yapay Zekâ ile Tanışıyoruz | [hafta-01](hafta-01) |
-| 02 | Karar Veren Programlar | [hafta-02](hafta-02) |
-| 03 | Listeler ve Döngüler: Veri Toplayan Zeki | [hafta-03](hafta-03) |
+| Hafta | Konu | Sunum | Ödev |
+| --- | --- | --- | --- |
+| 01 | Yapay Zekâ ile Tanışıyoruz | [PDF](hafta-01/sunum-yapay-zeka-ile-tanisiyoruz.pdf) | [hafta-01](hafta-01) |
+| 02 | Karar Veren Programlar | [PDF](hafta-02/sunum-karar-veren-programlar.pdf) | [hafta-02](hafta-02) |
+| 03 | Listeler ve Döngüler: Veri Toplayan Zeki | [PDF](hafta-03/sunum-listeler-ve-donguler.pdf) | [hafta-03](hafta-03) |
+| 04 | Sözlükler ve Fonksiyonlar | [PDF](hafta-04/sunum-sozlukler-ve-fonksiyonlar.pdf) | – |
 
 Her hafta klasöründe şunlar var:
 
 - `README.md`: o haftanın kısa konu özeti ve ödev soruları
+- `sunum-….pdf`: derste işlediğimiz slaytlar
 - `TESLIM.md`: teslim etmeden önce dolduracağın kontrol listesi
 - `ilk-cozum` ve `tekrar-1` … `tekrar-5`: soruları yazacağın hazır Python dosyaları
 

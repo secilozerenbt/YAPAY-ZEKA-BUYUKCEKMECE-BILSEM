@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Ders sunumu:** [Yapay Zekâ ile Tanışıyoruz (PDF)](sunum-yapay-zeka-ile-tanisiyoruz.pdf)
+
 ## Bu hafta neler öğrendik?
 
 - **Yapay zekâ nedir?** Bilgisayarın insan gibi karar vermesini, örneklerden öğrenmesini sağlayan programlar.

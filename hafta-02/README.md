@@ -2,6 +2,8 @@
 
 Büyükçekmece BİLSEM · Yapay Zekâ Atölyesi
 
+**Ders sunumu:** [Karar Veren Programlar (PDF)](sunum-karar-veren-programlar.pdf)
+
 ## Bu hafta neler öğrendik?
 
 - **Karşılaştırmalar** `True` (doğru) ya da `False` (yanlış) sonucu verir: `==  !=  <  >  <=  >=`

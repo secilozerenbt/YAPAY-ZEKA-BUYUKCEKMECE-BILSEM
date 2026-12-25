@@ -22,10 +22,12 @@ Her hafta klasöründe şunlar var:
 
 **Bir kez yapman yeterli:**
 
-1. GitHub'da `yapay-zeka-atolyesi` adında bir depo aç ve **Private** seç.
+1. Bu sayfanın üstündeki **Use this template → Create a new repository** seçeneğine tıkla. Depona `yapay-zeka-atolyesi` adını ver, **Private** seç ve **Create repository** ile oluştur. Bütün hafta klasörleri kendi hesabına kopyalanır. Depon zaten varsa bu adımı atla.
 2. Deponun **Settings → Collaborators** bölümünden öğretmenini (`secilozerenbt`) davet et ve depo bağlantını ona gönder.
 
 **Her hafta:**
+
+Sonradan eklenen haftalar kendi depona kendiliğinden gelmez. Yeni haftanın klasörünü şu adımlarla al:
 
 1. Bu sayfada yeşil **Code** düğmesine, sonra **Download ZIP** seçeneğine tıkla. ZIP'i aç ve o haftanın klasörünü (ör. `hafta-03`) bilgisayarına al.
 2. Soruları VS Code'da önce `ilk-cozum`, sonra `tekrar-1` … `tekrar-5` klasörlerinde çöz ve çalıştır.

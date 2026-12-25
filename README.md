@@ -9,7 +9,7 @@ Her haftanın konusunu ve ödevini bu sayfada bulacaksın. Soruları buradan oku
 | 01 | Yapay Zekâ ile Tanışıyoruz | [PDF](hafta-01/sunum-yapay-zeka-ile-tanisiyoruz.pdf) | [hafta-01](hafta-01) |
 | 02 | Karar Veren Programlar | [PDF](hafta-02/sunum-karar-veren-programlar.pdf) | [hafta-02](hafta-02) |
 | 03 | Listeler ve Döngüler: Veri Toplayan Zeki | [PDF](hafta-03/sunum-listeler-ve-donguler.pdf) | [hafta-03](hafta-03) |
-| 04 | Sözlükler ve Fonksiyonlar | [PDF](hafta-04/sunum-sozlukler-ve-fonksiyonlar.pdf) | – |
+| 04 | Sözlükler ve Fonksiyonlar | [PDF](hafta-04/sunum-sozlukler-ve-fonksiyonlar.pdf) | [hafta-04](hafta-04) |
 
 Her hafta klasöründe şunlar var:
 
